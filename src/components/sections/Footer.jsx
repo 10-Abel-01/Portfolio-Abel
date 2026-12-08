@@ -50,7 +50,7 @@ const Footer = () => {
                             <ul className="space-y-3 text-gray-400 font-light">
                                 <li className="flex items-start gap-2.5 text-muted-foreground text-sm">
                                     <Mail size={15} className="mt-0.5 flex-shrink-0 text-primary/60" />
-                                    abel061001@gmail.com
+                                    abel061001@gmail.com or abelsaferyan06@gmail.com
                                 </li>
                                 <li className="flex items-start gap-2.5 text-muted-foreground text-sm">
                                     <Phone size={15} className="mt-0.5 flex-shrink-0 text-primary/60" />

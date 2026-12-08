@@ -60,7 +60,7 @@ src/
 
 ## Kontak
 
-- **Email:** abel061001@gmail.com
+- **Email:** abel061001@gmail.com or abelsaferyan06@gmail.com
 - **LinkedIn:** [linkedin.com/in/abel-saferyan](https://www.linkedin.com/in/abel-saferyan-03346120b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - **GitHub:** [@10-Abel-01](https://github.com/10-Abel-01)
 
