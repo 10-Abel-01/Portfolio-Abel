@@ -52,7 +52,7 @@ const Hero = () => {
         </h2>
 
         <p className="text-gray-400 text-lg md:text-xl max-w-xl font-light">
-          Web Developer &amp; Music Enthusiast | Coding that resonates.
+          Software Engineer &amp; Music Enthusiast | Coding that resonates.
         </p>
 
         <div className="flex gap-3 flex-wrap">

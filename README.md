@@ -1,6 +1,6 @@
 # Abel Saferyan — Portfolio
 
-Portfolio personal saya sebagai Web Developer, dibangun dengan React + Vite + Tailwind CSS.
+Portfolio personal saya sebagai Software Engineer, dibangun dengan React + Vite + Tailwind CSS.
 
 🌐 **Live:** [portofolio-abel-pi.vercel.app](https://portofolio-abel-pi.vercel.app)
 

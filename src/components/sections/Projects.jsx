@@ -6,8 +6,17 @@ import dashboard from "../../assets/dashboard.png";
 import jokiTugas from "../../assets/joki-tugas.jpg";
 import Solar from "../../assets/solar.png";
 import Zynova from "../../assets/zynova.png";
+import deksha from "../../assets/deksha.png";
 
 const projects = [
+  {
+    title: "Rebuild System PT Deksha Orla Tranggana",
+    desc: "Membangun ulang website company profile dan CMS pada perusahaan.",
+    image: deksha,
+    alt: "Deksha Preview",
+    tags: ["Fullstack Development", "UI/UX Design", "Next.js", "Laravel Filament"],
+    demo: "https://deksha.co.id"
+  },
   {
     title: "Web Company Profile",
     desc: "Merancang Desain/Asset pada Zynovaworks.",
@@ -51,7 +60,7 @@ const projects = [
     image: jokiTugas,
     alt: "Joki Tugas Preview",
     tags: ["Ms Office", "UI/UX Design", "Web/Mobile Programming"],
-  },
+  }
 ];
 
 const ProjectCard = ({ project, index }) => {
